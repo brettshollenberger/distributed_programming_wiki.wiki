@@ -25,7 +25,7 @@
 * [[Eavesdropping Attacks | Eavesdropping Attacks]]
 * [[Omission | Omission]]
 
-## Cryptographic Abstractions
+## [[Cryptographic Abstractions | Cryptographic Abstractions]]
 * [[Hash Functions | Hash Functions]]
 * [[MACs | MACs]]
 * [[Digital Signatures | Digital Signatures]]
