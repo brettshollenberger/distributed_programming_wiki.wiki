@@ -1,59 +1,55 @@
 # Basic Abstractions
 
 ## Distributed Computation
+* Processes
+* Messages
+* Automata
+* Process Step
 
-* Processes & Messages
-    * Processes
-    * Messages
+## Classes of Algorithmic Guarantees
+* Safety
+* Liveness
 
-* Distributed Computation
-    * Automata
-    * Process Step
+## Process Abstractions
+* Failures
+* Crashes
+* Omissions
+* Recoveries
 
-* Classes of Algorithmic Guarantees
-    * Safety
-    * Liveness
+# Classes of Distributed Failure
+* Fail-Stop
+* Fail-Recovery
+* Fail-Silent
+* Fail-Noisy
+* Fail-Arbitrary (Byzantine Fault)
+* Eavesdropping Attacks
+* Omission
 
-* Process Abstractions
-    * Failures
-    * Crashes
-    * Omissions
-    * Recoveries
+# Cryptographic Abstractions
+* Hash Functions
+* MACs
+* Digital Signatures
 
-* Classes of Distributed Failure
-    * Fail-Stop
-    * Fail-Recovery
-    * Fail-Silent
-    * Fail-Noisy
-    * Fail-Arbitrary (Byzantine Fault)
-    * Eavesdropping Attacks
-    * Omission
+# Communication Abstractions
+* Link Failures
+* Fair-Loss Links
+* Stubborn Links
+* Perfect Links
+* Logged Perfect Links
+* Authenticated Perfect Links
 
-* Cryptographic Abstractions
-    * Hash Functions
-    * MACs
-    * Digital Signatures
+# Timing Abstractions
+* Asynchronous System
+* Synchronous System
+* Partial Synchrony
+* Failure Detection
+* Perfect Failure Detection
+* Eventually Perfect Failure Detection
 
-* Communication Abstractions
-    * Link Failures
-    * Fair-Loss Links
-    * Stubborn Links
-    * Perfect Links
-    * Logged Perfect Links
-    * Authenticated Perfect Links
-
-* Timing Abstractions
-    * Asynchronous System
-    * Synchronous System
-    * Partial Synchrony
-    * Failure Detection
-    * Perfect Failure Detection
-    * Eventually Perfect Failure Detection
-
-* Agreement Abstractions
-    * Leader Election
-    * Eventual Leader Election
-    * Monarchical Eventual Leader Detection
-    * Byzantine Leader Election
+# Agreement Abstractions
+* Leader Election
+* Eventual Leader Election
+* Monarchical Eventual Leader Detection
+* Byzantine Leader Election
   
-* Distributed System Models
+# Distributed System Models
