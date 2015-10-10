@@ -16,7 +16,7 @@
 * [[Omissions | Omissions]]
 * [[Recoveries | Recoveries]]
 
-# Classes of Distributed Failure
+## Classes of Distributed Failure
 * [[Fail-Stop | Fail-Stop]]
 * [[Fail-Recovery | Fail-Recovery]]
 * [[Fail-Silent | Fail-Silent]]
@@ -25,12 +25,12 @@
 * [[Eavesdropping Attacks | Eavesdropping Attacks]]
 * [[Omission | Omission]]
 
-# Cryptographic Abstractions
+## Cryptographic Abstractions
 * [[Hash Functions | Hash Functions]]
 * [[MACs | MACs]]
 * [[Digital Signatures | Digital Signatures]]
 
-# Communication Abstractions
+## Communication Abstractions
 * [[Link Failures | Link Failures]]
 * [[Fair-Loss Links | Fair-Loss Links]]
 * [[Stubborn Links | Stubborn Links]]
@@ -38,7 +38,7 @@
 * [[Logged Perfect Links | Logged Perfect Links]]
 * [[Authenticated Perfect Links | Authenticated Perfect Links]]
 
-# Timing Abstractions
+## Timing Abstractions
 * [[Asynchronous System | Asynchronous System]]
 * [[Synchronous System | Synchronous System]]
 * [[Partial Synchrony | Partial Synchrony]]
@@ -46,11 +46,8 @@
 * [[Perfect Failure Detection | Perfect Failure Detection]]
 * [[Eventually Perfect Failure Detection | Eventually Perfect Failure Detection]]
 
-# Agreement Abstractions
+## Agreement Abstractions
 * [[Leader Election | Leader Election]]
 * [[Eventual Leader Election | Eventual Leader Election]]
 * [[Monarchical Eventual Leader Detection | Monarchical Eventual Leader Detection]]
 * [[Byzantine Leader Election | Byzantine Leader Election]]
-  
-# Distributed System Models
-
