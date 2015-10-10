@@ -2,7 +2,7 @@
 
 ## Distributed Computation
 * [[Processes | Processes]]
-* [[Messages | Messages]]
+* [[Links | Links]]
 * [[Automata | Automata]]
 * [[Process Step | Process Step]]
 
