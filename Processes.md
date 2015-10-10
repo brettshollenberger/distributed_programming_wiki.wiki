@@ -2,7 +2,7 @@
 
 Distributed programming is just a group of actors working together towards some goal. Actors can be computers, actual physical processes, or threads in those processes. At this very fundamental level, **processes** are the actors that can perform some component of the overall task.
 
-Since processes must be capable of interacting with other processes in the distributed system to coordinate work, they must be able to communicate--the communications channel abstraction is called a [[Link | Links]].
+Since processes must be capable of interacting with other processes in the distributed system to coordinate work, they must be able to communicate--the communications channel abstraction is called a [[link | Links]].
 
 For the sake of universality, it makes sense to consider certain properties of distributed systems at this very abstract level, with classes of processes being broken down by the [[types of faults individual processes are prey to | Classes of Distributed Failure]]. 
 
