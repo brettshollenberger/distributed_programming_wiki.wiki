@@ -6,4 +6,4 @@ System can respond to crashes in a number of ways, such as [[crash-stop | Crash-
 
 It's useful to consider the number `f` of processes that must fail in order for the algorithm to cease functioning correctly. At `f-1`, the algorithm does not fail; it fails at `f`. 
 
-The ratio of `f` to `N` (the number of processes in the system) describes the system's resilience. 
+The ratio of `f` to `N` (the number of processes in the system) describes the system's [[resilience | Resilience]].
