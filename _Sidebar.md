@@ -1,5 +1,3 @@
-# Basic Abstractions
-
 ## Distributed Computation
 * Processes
 * Messages
