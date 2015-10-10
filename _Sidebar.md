@@ -49,5 +49,3 @@
 * Eventual Leader Election
 * Monarchical Eventual Leader Detection
 * Byzantine Leader Election
-  
-# Distributed System Models
