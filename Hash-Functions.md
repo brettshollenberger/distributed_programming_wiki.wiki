@@ -1,3 +1,7 @@
 Cryptographic hash functions are hash functions which are practically impossible to invert. It should be fast to create the hash from a given input, but intractable to create the original message given only the hash, and infeasible to find two messages with the same hash. 
 
 Generally the purposes of cryptographic hash functions, as opposed to general hash functions--which have many additional applications--is information security. [[MACs | MACs]] and [[digital signatures | digital signatures]] are two examples of cryptographic hashing used for information security purposes. 
+
+As with general hashing algorithms, cryptographic hashing algorithms intend to take strings of arbitrary length and convert them into strings of fixed length.
+
+In distributed programming, generally a distributed oracle, accessible to every process in the system, maintains a list `L` of all seen input values. When a process requests a key `k` such that `k` is a member of `L`, `H` responds with the index of `k` in `L`. Otherwise, it appends `x` to `L` and returns its index (ie. the distributed oracle memoizes its results). Because--as a reminder--hashing functions are deterministic and referentially transparent, the intention of memoization is response efficiency, rather than ensuring determinism among distributed processes.
