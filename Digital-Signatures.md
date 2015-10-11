@@ -1,3 +1,5 @@
 # Digital Signatures
 
 Digital signatures, unlike [[MACs | MACs]], use asymmetric encryption to verify messages. For distributed programming environments, this not only has the benefits of asymmetric encryption (including that it is more secure than symmetric encryption because there is no fear of the symmetric key leaking), but it also has important co-benefits: like the ability for a third party to verify that node `A` sent message `m` to node `B`. Since the public key can be known by any party, a third party can guarantee that `A` did or did not send `m` to `B`, an important component in the Byzantine generals problem. 
+
+However, due to the underlying mathematical structure of public key cryptography, asymmetric key cryptography is significantly more expensive than symmetric cryptography primitives. 
