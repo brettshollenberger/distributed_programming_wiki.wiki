@@ -24,6 +24,7 @@
 * [[Omission | Omission]]
 
 #### [[Cryptographic Abstractions | Cryptographic Abstractions]]
+* [[Distributed Oracles | Distributed Oracles]]
 * [[Hash Functions | Hash Functions]]
 * [[MACs | MACs]]
 * [[Digital Signatures | Digital Signatures]]
