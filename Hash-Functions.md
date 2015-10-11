@@ -1,0 +1,3 @@
+Cryptographic hash functions are hash functions which are practically impossible to invert. It should be fast to create the hash from a given input, but intractable to create the original message given only the hash, and infeasible to find two messages with the same hash. 
+
+Generally the purposes of cryptographic hash functions, as opposed to general hash functions--which have many additional applications--is information security. [[MACs | MACs]] and [[digital signatures | digital signatures]] are two examples of cryptographic hashing used for information security purposes. 
